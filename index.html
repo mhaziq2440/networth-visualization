@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05060a" />
+    <title>Net Worth Periodic Table</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="scene"></div>
+
+      <header id="topbar">
+        <div class="brand">
+          <span class="brand-mark">NW</span>
+          <div class="brand-text">
+            <h1>Net Worth Periodic Table</h1>
+            <p id="data-source">Loading data…</p>
+          </div>
+        </div>
+
+        <nav id="layout-switch" aria-label="Layout"></nav>
+
+        <div id="account"></div>
+      </header>
+
+      <div id="legend">
+        <span class="legend-title">Net worth</span>
+        <span class="legend-item"><i class="dot red"></i>&lt; $100K</span>
+        <span class="legend-item"><i class="dot orange"></i>$100K – $200K</span>
+        <span class="legend-item"><i class="dot green"></i>&gt; $200K</span>
+      </div>
+
+      <div id="hint">Drag to orbit · Scroll to zoom · Click a layout above</div>
+
+      <div id="login" class="overlay">
+        <div class="login-card">
+          <div class="login-logo">NW</div>
+          <h2>Net Worth Periodic Table</h2>
+          <p class="login-copy">
+            Sign in with Google to explore the 3D net-worth gallery built from the
+            Google Sheet.
+          </p>
+
+          <div id="google-button"></div>
+          <p id="auth-status" class="auth-status"></p>
+
+          <button id="demo-button" type="button" class="ghost-button" hidden>
+            Developer preview
+          </button>
+        </div>
+      </div>
+
+      <div id="loader" class="loader">
+        <div class="spinner"></div>
+        <p>Building the periodic table…</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
